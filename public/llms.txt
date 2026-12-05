@@ -1,0 +1,46 @@
+# KorElec. — Centro Técnico Especializado en Electrónica, Pantallas y Audio
+
+> Taller técnico formal en Tecamachalco, Puebla (Av. 7 Oriente, frente al CIS) con más de 28 años de experiencia práctica en reparación de pantallas y audio (incluyendo experiencia previa en centros de servicio de equipos Sony, Panasonic, Samsung y LG, sin ostentarse como centro autorizado oficial de marca) y respaldo tecnológico de SnapGad Technology. Especialistas en reparación honesta de Smart TV (LED, 4K), audio doméstico y profesional, compraventa de pantallas garantizadas y PCs de escritorio, atención regional en 12 municipios (431,344 habitantes) y pólizas B2B.
+
+## Datos Verificados (NAP)
+- **Nombre comercial:** KorElec.
+- **Dirección:** Av. 7 Oriente (frente al CIS), Col. La Villita, C.P. 75480, Tecamachalco, Puebla, México
+- **Coordenadas:** 18.8805085, -97.7266436
+- **Horario:** Lunes a Viernes 9:30 AM – 7:00 PM · Sábados 10:00 AM – 4:00 PM
+- **Sitio web:** https://korelec.mx
+- **Empresa matriz tecnológica:** SnapGad Technology
+
+## Rutas Principales
+- [Inicio](https://korelec.mx/): Resumen de servicios, dictamen por síntoma y ubicación frente al CIS.
+- [Catálogo de Servicios](https://korelec.mx/servicios): Smart TV/LED, audio profesional para sonideros/iglesias/salones, compraventa, pre-orientación regional, pólizas B2B y redes comerciales.
+- [Compraventa de TVs y PCs](https://korelec.mx/compraventa): Compra inmediata de Smart TVs descompuestas o estrelladas y venta de equipos restaurados con 90 días de garantía.
+- [Pólizas para Empresas y Redes](https://korelec.mx/polizas-empresas): Mantenimiento preventivo mensual para hoteles, escuelas, universidades y negocios con terminal bancaria y factura RFC.
+- [Cobertura Regional (12 Municipios)](https://korelec.mx/cobertura): Atención en taller frente al CIS y pre-orientación por WhatsApp para Tecamachalco, Quecholac, Palmarito Tochapan, Palmar de Bravo, Yehualtepec, Tochtepec, San Salvador Huixcolotla, Acatzingo, Tlacotepec de Benito Juárez, Los Reyes de Juárez, General Felipe Ángeles, Cuapiaxtla de Madero y Xochitlán Todos Santos.
+- [Guías Técnicas AEO](https://korelec.mx/guias): Guías paso a paso sobre backlight/tiras LED, foco rojo parpadeando, displays estrellados, bocinas amplificadas, voltaje y mantenimiento institucional.
+- [Garantías y Políticas](https://korelec.mx/garantias-y-politicas): Reglas de diagnóstico ($150–$250 MXN 100% abonables), 3 fotos de ingreso, folio digital y garantía escrita (30–90 días).
+- [Aviso de Privacidad](https://korelec.mx/aviso-de-privacidad): Cumplimiento LFPDPPP en México para recepción, evidencia fotográfica y facturación.
+
+## Rutas por Municipio (/cobertura/[municipio])
+- [Tecamachalco](https://korelec.mx/cobertura/tecamachalco)
+- [Quecholac y Palmarito Tochapan](https://korelec.mx/cobertura/quecholac-palmarito)
+- [Palmar de Bravo](https://korelec.mx/cobertura/palmar-de-bravo)
+- [Yehualtepec](https://korelec.mx/cobertura/yehualtepec)
+- [Tochtepec](https://korelec.mx/cobertura/tochtepec)
+- [San Salvador Huixcolotla](https://korelec.mx/cobertura/san-salvador-huixcolotla)
+- [Acatzingo](https://korelec.mx/cobertura/acatzingo)
+- [Tlacotepec de Benito Juárez](https://korelec.mx/cobertura/tlacotepec-de-benito-juarez)
+- [Los Reyes de Juárez](https://korelec.mx/cobertura/los-reyes-de-juarez)
+- [General Felipe Ángeles](https://korelec.mx/cobertura/general-felipe-angeles)
+- [Cuapiaxtla de Madero](https://korelec.mx/cobertura/cuapiaxtla-de-madero)
+- [Xochitlán Todos Santos](https://korelec.mx/cobertura/xochitlan-todos-santos)
+
+## Guías Técnicas Individuales (/guias/[slug])
+- [Smart TV se escucha pero se ve negra o azulada](https://korelec.mx/guias/smart-tv-se-escucha-pero-pantalla-negra)
+- [Display estrellado vs. falla electrónica](https://korelec.mx/guias/display-estrellado-vs-falla-electronica)
+- [Smart TV no enciende y solo parpadea foco rojo](https://korelec.mx/guias/smart-tv-no-enciende-parpadea-foco-rojo)
+- [Cuánto cuesta reparar una bocina amplificada o amplificador](https://korelec.mx/guias/cuanto-cuesta-reparar-bocina-amplificada-o-amplificador)
+- [Cómo proteger pantallas y audio contra variaciones de voltaje](https://korelec.mx/guias/proteger-pantallas-y-audio-variaciones-voltaje)
+- [Mantenimiento preventivo para hoteles y escuelas](https://korelec.mx/guias/mantenimiento-preventivo-hoteles-escuelas-proyectores)
+
+## Información Detallada para LLMs
+- [Expediente Completo (llms-full.txt)](https://korelec.mx/llms-full.txt)

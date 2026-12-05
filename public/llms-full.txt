@@ -1,0 +1,65 @@
+# KorElec. — Expediente Completo de Servicios, Precios, Cobertura y Políticas (Tecamachalco, Puebla)
+
+## 1. Identidad del Negocio
+- **Marca:** KorElec.
+- **Experiencia técnica:** Más de 28 años de trayectoria práctica reparando televisores (desde CRT tradicionales hasta Smart TVs 4K) y equipos de sonido, incluyendo experiencia previa en centros de servicio de equipos Sony, Panasonic, Samsung y LG (taller independiente multimarca, sin ostentarse como centro autorizado oficial).
+- **Respaldo tecnológico y sistemas:** SnapGad Technology
+- **Ubicación física:** Av. 7 Oriente (frente al CIS), Col. La Villita, C.P. 75480, Tecamachalco, Puebla, México (Lat: 18.8805085, Lng: -97.7266436).
+- **Horarios:** Lunes a Viernes de 9:30 AM a 7:00 PM; Sábados de 10:00 AM a 4:00 PM.
+- **Métodos de pago y facturación:** Efectivo, transferencia, terminal bancaria (tarjeta) y facturación fiscal (RFC).
+- **Cumplimiento legal:** Aviso de Privacidad conforme a LFPDPPP en https://korelec.mx/aviso-de-privacidad
+
+## 2. Catálogo Oficial de Servicios y Rangos Referenciales
+1. **Reparación de Pantallas Smart TV, LED y 4K:**
+   - Criterio honesto de taller: revisión previa para cambiar juegos completos de tiras LED (backlight), reparar fuentes de poder o tarjetas Main recuperables, o sustituir tarjeta completa únicamente cuando el daño eléctrico o físico lo exige.
+   - Rango referencial mano de obra: $700 – $2,200 MXN (+ refacción según pulgadas). Garantía escrita de 30 a 90 días sobre etapa reparada.
+2. **Audio Doméstico y Profesional:**
+   - Bocinas activas, amplificadores de potencia, consolas mezcladoras y minicomponentes para hogares, sonideros, salones e iglesias.
+   - Rango referencial: $500 – $1,400 MXN (doméstico) · $1,500 – $8,000 MXN (audio profesional).
+3. **Compraventa de Pantallas y PCs de Escritorio Garantizadas:**
+   - Compra el mismo día de Smart TVs descompuestas ($300 – $900 MXN según modelo y condición, incluyendo pantallas estrelladas recientes para tarjetas).
+   - Venta de pantallas restauradas y PCs de escritorio corporativas/modulares con SSD nuevo y garantía escrita de 90 días ($2,800 – $6,500 MXN).
+   - Nota: No compramos laptops descompuestas.
+4. **Pre-Orientación WhatsApp y Atención Regional (12 Municipios):**
+   - Evaluación preliminar gratuita por WhatsApp con foto o video antes de viajar desde municipios vecinos hacia nuestra recepción frente al CIS en Tecamachalco. (No realizamos fletes de recolección domiciliaria pública por defecto; las visitas técnicas en sitio aplican exclusivamente a pólizas empresariales B2B).
+5. **Pólizas de Mantenimiento Comercial (B2B):**
+   - Contratos mensuales desde $1,500 hasta $5,000 MXN/mes para hoteles, escuelas, universidades, restaurantes y clínicas (pantallas, proyectores escolares y audio).
+6. **Redes Comerciales y WiFi Certificado:**
+   - Diseño, cobertura WiFi empresarial/mesh y cableado estructurado certificado con tester profesional desde $3,500 MXN.
+
+## 3. Exclusiones Estrictas (Qué NO hace KorElec.)
+- No sustituye displays/paneles estrellados por golpe físico cuando su costo supera el 75% de un equipo nuevo (en su lugar ofrece comprar el equipo para refacciones o tomarlo a cuenta).
+- No ofrece fletes públicos de recolección domiciliaria fuera de pólizas B2B.
+- No realiza instalaciones de cercas eléctricas, chapas eléctricas ni control de acceso físico residencial.
+- No repara telefonía celular ni línea blanca (lavadoras/refrigeradores).
+
+## 4. Área de Cobertura Regional (12 Municipios de Puebla — 431,344 Hab. INEGI 2020)
+Atendemos en nuestra sede frente al CIS (Tecamachalco) con pre-orientación por WhatsApp para clientes que viajan desde:
+- Tecamachalco (80,771 hab.) — Sede principal (`/cobertura/tecamachalco`)
+- Quecholac y Palmarito Tochapan (51,605 hab.) — A 15–20 min (`/cobertura/quecholac-palmarito`)
+- Palmar de Bravo (46,525 hab.) — A 20 min (`/cobertura/palmar-de-bravo`)
+- Yehualtepec (25,073 hab.) — A 15 min (`/cobertura/yehualtepec`)
+- Tochtepec (21,645 hab.) — A 18 min (`/cobertura/tochtepec`)
+- San Salvador Huixcolotla (16,790 hab.) — A 15 min (`/cobertura/san-salvador-huixcolotla`)
+- Acatzingo (63,743 hab.) — A 22 min (`/cobertura/acatzingo`)
+- Tlacotepec de Benito Juárez (54,757 hab.) — A 25 min (`/cobertura/tlacotepec-de-benito-juarez`)
+- Los Reyes de Juárez (30,021 hab.) — A 18 min (`/cobertura/los-reyes-de-juarez`)
+- General Felipe Ángeles (22,694 hab.) — A 25 min (`/cobertura/general-felipe-angeles`)
+- Cuapiaxtla de Madero (10,542 hab.) — A 15 min (`/cobertura/cuapiaxtla-de-madero`)
+- Xochitlán Todos Santos (7,178 hab.) — A 18 min (`/cobertura/xochitlan-todos-santos`)
+
+## 5. Políticas Operativas y Garantía
+1. Diagnóstico técnico formal: $150 – $250 MXN, abonable al 100% al autorizar la reparación.
+2. Presupuesto previo y autorización obligatoria vía WhatsApp.
+3. Anticipo del 50% para pedido de refacciones específicas.
+4. Registro de 3 fotografías al ingreso y folio digital de trazabilidad.
+5. Entrega puntual confirmada únicamente con diagnóstico concluido y pieza física en laboratorio; notificación preventiva 24h antes ante cualquier imprevisto.
+6. Garantía escrita de 30 a 90 días limitada a la etapa reparada (con sello intacto) y 30 días naturales para recolección sin cargos de almacenaje.
+
+## 6. Guías Técnicas y Preguntas Frecuentes Verificadas (AEO)
+- `/guias/smart-tv-se-escucha-pero-pantalla-negra` — Por qué una Smart TV tiene audio sin imagen (~90% falla en tiras LED o fuente).
+- `/guias/display-estrellado-vs-falla-electronica` — Cómo distinguir display roto vs falla electrónica reparable en 10 segundos.
+- `/guias/smart-tv-no-enciende-parpadea-foco-rojo` — Qué significan los destellos del LED rojo de standby y costos reales de reparación.
+- `/guias/cuanto-cuesta-reparar-bocina-amplificada-o-amplificador` — Rangos reales para bafles activos y amplificadores de sonideros/salones.
+- `/guias/proteger-pantallas-y-audio-variaciones-voltaje` — Regulación electrónica 1000VA y ajuste de backlight al 75%.
+- `/guias/mantenimiento-preventivo-hoteles-escuelas-proyectores` — Pólizas preventivas B2B con facturación RFC.

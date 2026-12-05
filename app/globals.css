@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+:root {
+  --korelec-indigo: #2823bc;
+  --korelec-indigo-deep: #302c9b;
+  --korelec-blue: #0057ff;
+  --korelec-cyan: #38bdf8;
+  --korelec-bg: #ffffff;
+  --korelec-ice: #f4f7fc;
+  --korelec-ink: #0a1024;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #0a1024;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+/* Unified bold corporate geometric headings */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.bg-light-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-tech-grid,
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.korelec-card-shadow {
+  box-shadow:
+    0 1px 2px rgba(10, 16, 36, 0.04),
+    0 18px 40px -24px rgba(40, 35, 188, 0.16);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes korelec-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: korelec-marquee 38s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes pulse-ring {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 3.4s ease-in-out infinite;
+}
+
+@keyframes hero-float-3d {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-hero-float {
+  animation: hero-float-3d 4.8s ease-in-out infinite;
+}
+
+@keyframes hero-orbit-cw {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
+.animate-orbit-cw {
+  animation: hero-orbit-cw 18s linear infinite;
+}
+
+@keyframes hero-orbit-ccw {
+  0% {
+    transform: rotateZ(360deg);
+  }
+  100% {
+    transform: rotateZ(0deg);
+  }
+}
+
+.animate-orbit-ccw {
+  animation: hero-orbit-ccw 26s linear infinite;
+}
+
+@keyframes hero-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  55%,
+  100% {
+    transform: translateX(220%) skewX(-22deg);
+  }
+}
+
+.animate-hero-sheen {
+  animation: hero-sheen 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-ticker,
+  .animate-pulse-ring,
+  .animate-hero-float,
+  .animate-orbit-cw,
+  .animate-orbit-ccw,
+  .animate-hero-sheen {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

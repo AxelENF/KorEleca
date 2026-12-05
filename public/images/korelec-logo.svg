@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 190" fill="none">
+  <defs>
+    <linearGradient id="eBlue" x1="125" y1="32" x2="235" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#1D6CF5"/>
+      <stop offset="100%" stop-color="#0E4FD6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Seamless slanted geometric K -->
+  <g fill="#FFFFFF">
+    <!-- K stem -->
+    <polygon points="44,32 76,32 52,158 20,158"/>
+    <!-- K upper + lower unified diagonal arms -->
+    <polygon points="128,32 166,32 95,95 132,158 96,158 64,102 69,86"/>
+  </g>
+
+  <!-- 3 electric-blue bars of E with uniform clean gap from K -->
+  <g fill="url(#eBlue)">
+    <polygon points="182,32 256,32 249,58 158,58"/>
+    <polygon points="122,82 232,82 225,108 114,108"/>
+    <polygon points="148,132 238,132 231,158 156,158"/>
+  </g>
+
+  <!-- Bold italic KorElec. wordmark -->
+  <text
+    x="284"
+    y="134"
+    fill="#FFFFFF"
+    font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="112"
+    font-weight="800"
+    font-style="italic"
+    letter-spacing="-3.5"
+  >KorElec.</text>
+</svg>
